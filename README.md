@@ -83,7 +83,9 @@ uv run python examples/say.py "Hello from Chatterbox."   # needs a running serve
 
 ## Status
 
-Unofficial, community-maintained. Not affiliated with LiveKit or Resemble AI.
+Built while exploring LiveKit Agents for [The Orb](https://github.com/makeratl/livekit-voice-demo),
+a voice agent on a fully self-hosted stack. It works and is tested, but it isn't actively
+maintained: fork it freely. Unofficial; not affiliated with LiveKit or Resemble AI.
 Tested against livekit-agents 1.9 and Chatterbox TTS API 2.1.
 
 ## License
